@@ -1,0 +1,117 @@
+/* Reset and base styles */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f5f5f5;
+    color: #333;
+    padding: 20px;
+}
+
+
+/* Header with Flexbox */
+
+header {
+    background: #002244;
+    color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+/* Intro section */
+
+.intro {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 2px solid #ddd;
+    border-radius: 6px;
+    text-align: center;
+}
+
+
+/* Car showcase using CSS Grid */
+
+.car-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.car-card {
+    background: white;
+    border: 2px solid #ccc;
+    padding: 15px;
+    border-radius: 6px;
+    text-align: center;
+}
+
+
+/* Footer */
+
+footer {
+    text-align: center;
+    margin-top: 20px;
+    padding: 15px;
+    background: #002244;
+    color: white;
+    border-radius: 6px;
+}
+
+
+/* ======================
+   Responsive Design
+   ====================== */
+
+
+/* Tablet view (2 columns) */
+
+@media (max-width: 900px) {
+    .car-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+
+/* Mobile view (1 column) */
+
+@media (max-width: 600px) {
+    .car-grid {
+        grid-template-columns: 1fr;
+    }
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
